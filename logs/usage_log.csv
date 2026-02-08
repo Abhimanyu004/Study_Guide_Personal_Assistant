@@ -1,0 +1,9 @@
+timestamp_ist,session_id,mode,sub_mode,topic,had_pdf,prompt_chars,response_chars,visuals_enabled,visuals_detected,visuals_used
+2026-02-05T22:46:39.603577+05:30,b461ef8a-0896-4326-9ea7-3d9de27375b1,🧩 Quizzer,📝 Generate Questions,dsa,0,3,3578,0,"mermaid,flow",1
+2026-02-05T23:19:47.811503+05:30,260387a5-1722-44c7-83f7-7cf6f66ba528,Explain,,dsa,0,3,3297,0,flow,1,Medium
+2026-02-05T23:20:53.599787+05:30,260387a5-1722-44c7-83f7-7cf6f66ba528,Quiz,Interactive,"Topic: oops, Questions: 5",0,25,17,0,none,0,Medium
+2026-02-08T09:36:45.863191+05:30,354275b2-d29f-469b-932d-06a34068c872,Explain,,dsa,0,3,3334,0,flow,1,Medium
+2026-02-08T11:01:09.134601+05:30,67282510-89fc-4c5d-9641-db6f9e702e9c,Explain,,summarize,1,9,75,0,none,0,Medium
+2026-02-08T11:02:58.022471+05:30,1b0a2bba-1c0e-4a04-8422-7d85a62014f2,Summary,,summarize,1,9,3699,0,flow,1,Medium
+2026-02-08T11:05:46.119305+05:30,1b0a2bba-1c0e-4a04-8422-7d85a62014f2,Explain,,what is the topic,1,17,196,0,none,0,Medium
+2026-02-08T11:14:06.179697+05:30,1b0a2bba-1c0e-4a04-8422-7d85a62014f2,Summary,,what is the topic,1,17,4744,0,flow,1,Medium
