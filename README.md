@@ -4,15 +4,8 @@
 ![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit)
 ![Gemini API](https://img.shields.io/badge/Backend-Gemini%202.5%20Flash-blue?logo=google)
 ![Python](https://img.shields.io/badge/Language-Python-yellow?logo=python)
-![IBM SkillsBuild](https://img.shields.io/badge/AICTE%20x%20IBM-SkillsBuild%20Internship-orange?logo=ibm)
-![Status](https://img.shields.io/badge/Status-Deployed-brightgreen)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![Version](https://img.shields.io/badge/version-1.2.0-purple)
-
----
-
-[![YouTube Demo](https://img.shields.io/badge/Watch-Demo%20Video-red?logo=youtube)](https://youtu.be/Yd0xMocB-V0)
-[![Live App](https://img.shields.io/badge/Try%20it%20Now-SGPA-success?logo=streamlit)](https://sgpai-study-buddy.streamlit.app/)
-[![HelpDoc](https://img.shields.io/badge/User%20Help-How%20to%20Use-blue?logo=google-drive)](https://drive.google.com/file/d/14NEdW6L4WC_hiqlhNBEElzJnfN60EZDa/view?usp=sharing)
 
 ---
 
@@ -26,8 +19,6 @@ Students often struggle to grasp difficult topics or summarize lengthy notes.
 - ❓ Generating quizzes, solving exam questions, and evaluating answers
 
 Combines **Streamlit** for UI and **Gemini 2.5 Flash API** for fast, intelligent AI responses — all in a clean chat-based interface.
-
-![SGPA Mobile Demo](https://github.com/user-attachments/assets/593f0b16-ebc5-4e93-b1f2-e2878c0c28a9)
 
 ---
 
@@ -97,20 +88,13 @@ SGPA/
 
 ---
 
-## 🪜 **Workflow**
-![SGPA Workflow](https://github.com/user-attachments/assets/2cdac27e-2ae1-4dcf-b339-3a63efcebbb3)
-![SGPA System Architecture](https://github.com/user-attachments/assets/ae8f9a61-c84b-4ebf-9081-f139b98cf441)
-©️🖼️ Diagram Credits: [https://gitdiagram.com/](https://gitdiagram.com/)
-
----
-
 ## 📚 In-Repo User Guide (Quick Start)
 
 You can keep the PDF as the detailed reference and mirror a concise, in-README guide here.
 
 ### 1️⃣ Getting Started
 
-- Open the deployed app: `https://sgpai-study-buddy.streamlit.app/`
+- Run the app locally using `streamlit run main.py`
 - Select a mode from the sidebar: **Explainer**, **Summarizer**, or **Quizzer**
 - Provide input (topic, notes, PDF, or questions) in the main chat area
 
@@ -131,11 +115,9 @@ You can keep the PDF as the detailed reference and mirror a concise, in-README g
 
 ### 3️⃣ Tips for Best Results
 
-- Mention exam context (e.g., “for B.Tech 3rd sem OS viva”) for sharper responses.  
-- Use follow-up prompts in the same chat to refine or extend answers.  
-- Reset the chat using the “New Chat” / reset option before switching topics heavily.
-
-For full details, screenshots, and troubleshooting, refer to the PDF: [![HelpDoc](https://img.shields.io/badge/User%20Help-How%20to%20Use-blue?logo=google-drive)](https://drive.google.com/file/d/14NEdW6L4WC_hiqlhNBEElzJnfN60EZDa/view?usp=sharing)
+- Mention exam context (e.g., "for B.Tech 3rd sem OS viva") for sharper responses.
+- Use follow-up prompts in the same chat to refine or extend answers.
+- Reset the chat using the "New Chat" / reset option before switching topics heavily.
 
 ---
 
@@ -171,28 +153,6 @@ For full details, screenshots, and troubleshooting, refer to the PDF: [![HelpDoc
 
 ---
 
-> 🧩 *“Integrating AI with Education — Making Learning Simpler, Smarter, and Accessible for All.”*
-
----
-
-## 📜 Usage & Attribution
-
-- You are welcome to **fork** this repository to learn from it or build your own version of SGPA.  
-- If you deploy this project publicly or create a derivative version:
-  - Keep the existing license file.  
-  - Credit **“SGPA by Ammaar Ahmad Khan (GPA95)”**.  
-  - Include a link back to the original repo:
-    - https://github.com/GPA95/SGPA
-
-For contributions, please see [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on forking, branching, and opening pull requests.
-
----
-
-## 👨‍💻 Author
-
-**Ammaar Ahmad Khan**  
-- GitHub: [@GPA95](https://github.com/GPA95)
-
-🌟 If you find this repository useful, please give it a star! 🌟
+> 🧩 *"Integrating AI with Education — Making Learning Simpler, Smarter, and Accessible for All."*
 
 ---

@@ -264,9 +264,6 @@ GOOGLE_API_KEY=your_key_here
 
 ## Support & Resources
 
-- **GitHub Repository**: [Link in sidebar]
-- **Demo Video**: [Link in sidebar]
-- **User Help Document**: [Link in sidebar]
 - **Implementation Summary**: See `IMPLEMENTATION_SUMMARY.md`
 - **Architecture Document**: See `ARCHITECTURE.md`
 
@@ -290,9 +287,8 @@ GOOGLE_API_KEY=your_key_here
 
 ## Feedback & Contributions
 
-- Report issues on GitHub
-- Suggest features via GitHub issues
-- Check demo video for usage examples
+- Report issues and suggest features for continuous improvement
+- Review the documentation for detailed information
 
 ---
 

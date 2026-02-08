@@ -295,6 +295,6 @@ SGPA/
 ## Support
 
 For issues or questions:
-- Check the user help document (linked in sidebar)
-- Review the demo video (linked in sidebar)
-- Check the GitHub repository
+- Review the QUICK_START.md guide
+- Check the ARCHITECTURE.md document for technical details
+- See the inline documentation in the codebase
