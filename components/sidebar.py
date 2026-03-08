@@ -72,4 +72,4 @@ def sidebar_ui():
         st.sidebar.info("Complete a quiz to see stats!")
 
     st.sidebar.divider()
-    st.sidebar.caption("✨ SGPA - AI Powered Study Assistant")
+    st.sidebar.caption("✨ AILA - AI-Integrated Learning Assistant")

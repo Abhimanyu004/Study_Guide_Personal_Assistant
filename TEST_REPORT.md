@@ -1,4 +1,4 @@
-# SGPA Application Test Report
+# AILA Application Test Report
 
 **Test Date:** 2026-02-05
 **Test Environment:** macOS, Python 3.14, Streamlit
@@ -334,7 +334,7 @@ All identified issues during testing have been resolved.
 Operating System: Darwin 25.2.0 (macOS)
 Python Version: 3.14
 Streamlit: Latest version in requirements.txt
-Working Directory: /Users/b.abhimanyu/Documents/personal-projects/SGPA
+Working Directory: /Users/b.abhimanyu/Documents/personal-projects/Study_Guide_Personal_Assistant
 Virtual Environment: venv (activated)
 Browser Access: http://localhost:8502
 ```

@@ -3,7 +3,7 @@ from components.sidebar import sidebar_ui
 from PIL import Image
 
 img = Image.open("assets/sgpa_logo.png")
-st.set_page_config(page_title="SGPA", page_icon=img, layout="wide")
+st.set_page_config(page_title="AILA", page_icon=img, layout="wide")
 
 # Initialize session state
 if "pdf_content" not in st.session_state:
@@ -29,7 +29,7 @@ if "current_topic" not in st.session_state:
 sidebar_ui()
 
 # Header
-st.title("Study Guide & Personal Assistant")
+st.title("AI - Integrated Learning Assistant")
 
 st.divider()
 
@@ -70,6 +70,6 @@ with tab6:
 # Footer
 st.divider()
 st.markdown(
-    "<p style='text-align: center; color: gray; font-size: 14px;'>made by abhimanyu and bharath</p>",
+    "<p style='text-align: center; color: gray; font-size: 14px;'>made by Abhimanyu and Bharath</p>",
     unsafe_allow_html=True
 )

@@ -1,4 +1,4 @@
-# SGPA Application Architecture
+# AILA Application Architecture
 
 ## Application Flow
 

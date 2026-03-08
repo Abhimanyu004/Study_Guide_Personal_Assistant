@@ -1,4 +1,4 @@
-# SGPA Refactoring Implementation Summary
+# AILA Refactoring Implementation Summary
 
 ## Completed Changes
 
@@ -135,7 +135,7 @@
 ## File Structure
 
 ```
-SGPA/
+AILA/
 ├── .streamlit/
 │   └── config.toml (UPDATED)
 ├── components/

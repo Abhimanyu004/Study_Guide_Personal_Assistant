@@ -1,4 +1,4 @@
-# 📘 **SGPA — Study Guide & Personal Assistant**
+# 📘 **AILA — AI-Integrated Learning Assistant**
 ## *AI-Powered Study Assistant*
 
 ![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit)
@@ -12,7 +12,7 @@
 ## 🧠 **Project Overview**
 
 Students often struggle to grasp difficult topics or summarize lengthy notes.  
-**SGPA** is an AI-powered web app that acts as a **personal academic assistant**, capable of:
+**AILA** is an AI-powered web app that acts as a **personal academic assistant**, capable of:
 
 - 🧩 Explaining complex concepts in simple terms  
 - 📄 Summarizing notes or uploaded PDFs  
@@ -67,7 +67,7 @@ Other Features:
 ## 🧱 **Project Structure**
 
 ```
-SGPA/
+AILA/
 ├── main.py
 ├── requirements.txt
 ├── assets/
@@ -102,11 +102,11 @@ You can keep the PDF as the detailed reference and mirror a concise, in-README g
 
 - **Explainer**:  
   Type your concept or question (e.g., “Explain paging in OS for exams”).  
-  SGPA returns a simple, exam-oriented explanation, plus an idea for a quick diagram you can sketch.
+  AILA returns a simple, exam-oriented explanation, plus an idea for a quick diagram you can sketch.
 
 - **Summarizer**:  
   Upload a PDF or paste notes.  
-  SGPA returns an exam-ready summary with headings, bullets, and practice questions.
+  AILA returns an exam-ready summary with headings, bullets, and practice questions.
 
 - **Quizzer**:  
   - Use “Generate Questions” for practice questions with an answer key.  

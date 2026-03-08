@@ -25,8 +25,8 @@
     - PDF-based study patterns
 
 - **Branding & UI Updates**
-  - Rebranded app in UI to **SGPA – Study Guide & Personal Assistant**.
-  - Added a custom SGPA logo and integrated it into the app header/page icon.
+  - Rebranded app in UI to **AILA – AI-Integrated Learning Assistant**.
+  - Added a custom AILA logo and integrated it into the app header/page icon.
   - Introduced a custom Streamlit theme (e.g., “Focus Forest” / “Modern Academic”) via `.streamlit/config.toml` for a more polished, student-friendly look.
 
 #### 🛠️ Internal & Maintenance

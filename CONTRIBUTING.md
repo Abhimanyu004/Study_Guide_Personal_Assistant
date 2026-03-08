@@ -1,4 +1,4 @@
-# Contributing to SGPA
+# Contributing to AILA
 
 Thanks for your interest in contributing to **Study Guide & Personal Assistant**!
 This project is open to improvements, bug fixes, and documentation updates.
@@ -27,7 +27,7 @@ If you are not sure whether an idea fits, feel free to open a small issue first 
 
     ```
     git clone <your-fork-url>
-    cd SGPA
+    cd Study_Guide_Personal_Assistant
     ```
 
 3. **Create a feature branch**

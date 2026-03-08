@@ -1,6 +1,6 @@
-# SGPA Quick Start Guide
+# AILA Quick Start Guide
 
-Welcome to the refactored SGPA application! This guide will help you get started quickly.
+Welcome to the refactored AILA application! This guide will help you get started quickly.
 
 ## Installation
 
@@ -292,4 +292,4 @@ GOOGLE_API_KEY=your_key_here
 
 ---
 
-**Enjoy studying with SGPA! 📚✨**
+**Enjoy studying with AILA! 📚✨**
